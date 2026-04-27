@@ -1,2 +1,20 @@
-# atmospheric-remote-sensing-japan-air-quality
-Assessing air quality over Japan using NASA satellite data (Sentinel-5P TROPOMI, MODIS MAIAC AOD) via Google Earth Engine, Python, and Power BI. Built on NASA ARSET methodology and Open Science 101 principles.
+# Atmospheric Applied Remote Sensing: Air Quality Over Japan
+
+Assessing tropospheric NO₂, aerosol optical depth (AOD), and SO₂ 
+over Japan using NASA satellite data and open science methodologies.
+
+## Project Overview
+...
+
+## Tools & Technology
+...
+
+## Data Sources
+...
+
+## Methodology
+Built on NASA ARSET training materials and NASA Open Science 101 
+(OSTEM) framework.
+
+## Author
+cloudrosemage
